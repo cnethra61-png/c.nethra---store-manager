@@ -1,0 +1,1 @@
+# c.nethra---store-manager
